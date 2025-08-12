@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C4FEDF-7088-4DB2-8446-5560FCB40E3E}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\modelos\\peliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C4FEDF-7088-4DB2-8446-5560FCB40E3E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\peliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Vistas.csproj|c:\\users\\estudiante\\desktop\\crud-rosemberg-20240100--main\\crud\\crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Vistas.csproj|solutionrelative:crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C4FEDF-7088-4DB2-8446-5560FCB40E3E}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\modelos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C4FEDF-7088-4DB2-8446-5560FCB40E3E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Vistas.csproj|solutionrelative:crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Crud.csproj|C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1E96575-9F36-4207-8E5C-521DE404EB71}|Crud\\Crud.csproj|solutionrelative:crud\\frmpeliculas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmPeliculas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Crud\\frmPeliculas.cs",
+              "RelativeDocumentMoniker": "Crud\\frmPeliculas.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Crud\\frmPeliculas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Crud\\frmPeliculas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T20:47:31.671Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPeliculas.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Crud\\frmPeliculas.cs",
+              "RelativeDocumentMoniker": "Crud\\frmPeliculas.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Crud\\frmPeliculas.cs",
+              "RelativeToolTip": "Crud\\frmPeliculas.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwv0sAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T19:52:13.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Modelos\\Conexion.cs",
+              "RelativeDocumentMoniker": "Modelos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Modelos\\Conexion.cs",
+              "RelativeToolTip": "Modelos\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T19:51:37.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Peliculas.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Modelos\\Peliculas.cs",
+              "RelativeDocumentMoniker": "Modelos\\Peliculas.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Modelos\\Peliculas.cs",
+              "RelativeToolTip": "Modelos\\Peliculas.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAiwGgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T19:47:00.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmPeliculas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\CRUD-Rosemberg-20240100--main\\CRUD\\Crud\\frmPeliculas.cs",
+              "RelativeDocumentMoniker": "Crud\\frmPeliculas.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\CRUD\\Crud\\frmPeliculas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\CRUD\\Crud\\frmPeliculas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T19:36:27.553Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
